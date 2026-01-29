@@ -1,0 +1,134 @@
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.exe
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.deps.json
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.runtimeconfig.json
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.pdb
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.Properties.Resources.resources
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.csproj.GenerateResource.cache
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.AssemblyInfoInputs.cache
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.AssemblyInfo.cs
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.csproj.CoreCompileInputs.cache
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\refint\fitnss otomasyon.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.pdb
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.genruntimeconfig.cache
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\ref\fitnss otomasyon.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.AnaSayfa.resources
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.Login.resources
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\System.Management.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.csproj.AssemblyReference.cache
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss o.6C4F9C15.Up2Date
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Guna.UI2.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.UyeEkle.resources
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win\lib\net10.0\System.Management.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.GuncelleSil.resources
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.Odeme.resources
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.UyeleriGoruntule.resources
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Azure.Core.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Azure.Identity.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\System.ClientModel.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\System.Memory.Data.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\enes ongun\source\repos\proje1\proje1\proje1\proje3\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.exe
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.deps.json
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.runtimeconfig.json
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\fitnss otomasyon.pdb
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Azure.Core.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Azure.Identity.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Guna.UI2.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Identity.Client.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\System.ClientModel.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\System.Management.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\System.Memory.Data.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\bin\Debug\net10.0-windows\runtimes\win\lib\net10.0\System.Management.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.csproj.AssemblyReference.cache
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.AnaSayfa.resources
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.GuncelleSil.resources
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.Login.resources
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.Odeme.resources
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.Properties.Resources.resources
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.UyeEkle.resources
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss_otomasyon.UyeleriGoruntule.resources
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.csproj.GenerateResource.cache
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.AssemblyInfoInputs.cache
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.AssemblyInfo.cs
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.csproj.CoreCompileInputs.cache
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss o.6C4F9C15.Up2Date
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\refint\fitnss otomasyon.dll
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.pdb
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\fitnss otomasyon.genruntimeconfig.cache
+C:\Users\enes ongun\Desktop\projelerim\fitnss otomasyon\obj\Debug\net10.0-windows\ref\fitnss otomasyon.dll
